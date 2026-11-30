@@ -207,6 +207,25 @@ footer a{font-weight:800;color:var(--gold);text-decoration:none}
 footer .footer-site{font-size:16px;margin-bottom:6px}
 footer .footer-site a{font-size:17px;text-decoration:underline;text-underline-offset:3px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+
+/* Mobile: phones (<=480px) — shrink the fanned deck so all three cards fit side by side */
+@media (max-width: 480px) {
+  .wrap { padding: 0 12px; }
+  .deck-area { padding: 10px 8px 6px; }
+  .deck { min-height: 200px; padding: 10px 0 4px; }
+  .pick-card { width: 102px; height: 153px; }
+  .pick-card:nth-child(1) { transform: rotate(-6deg) translateX(8px) translateY(4px); }
+  .pick-card:nth-child(2) { transform: rotate(0deg) translateY(-4px); }
+  .pick-card:nth-child(3) { transform: rotate(6deg) translateX(-8px) translateY(4px); }
+  .pick-card:nth-child(1):hover { transform: rotate(-4deg) translateX(8px) translateY(-8px); }
+  .pick-card:nth-child(3):hover { transform: rotate(4deg) translateX(-8px) translateY(-8px); }
+  .card-back:before { font-size: 30px; }
+  .card-back strong { font-size: 14px; }
+  .card-back small { font-size: 8px; letter-spacing: .12em; }
+  .deck-hint { font-size: 13px; }
+  .hero { padding: 20px 0 4px; }
+  .lede { font-size: 16px; }
+}
 </style>
 </head>
 <body>
